@@ -1,0 +1,41 @@
+body {
+  background-color: #24353f;
+}
+#login,
+#signup {
+  width: 60%;
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+#login .form-control:focus,
+#signup .form-control:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: #80bdff;
+  outline: 0;
+  box-shadow: 0 0 0 0 transparent;
+}
+#login .form-control::placeholder,
+#signup .form-control::placeholder {
+  color: white;
+  opacity: 70%;
+}
+#login a,
+#signup a {
+  text-decoration: none;
+}
+#login a:hover,
+#signup a:hover {
+  text-decoration: underline;
+}
+.navbar {
+  background-color: #24353f;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.welcome {
+  height: calc(100vh - 3.5rem);
+}
+.welcome > div {
+  width: 60%;
+  box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}

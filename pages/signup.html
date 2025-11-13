@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="../CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="../CSS/styles.css" />
+  </head>
+  <body>
+    <section id="signup" class="mx-auto my-5 py-5 px-5">
+      <h1 class="text-info text-opacity-75 text-center mb-3">
+        Smart Login System
+      </h1>
+      <input
+        type="name"
+        name="name"
+        id="name"
+        class="form-control bg-transparent text-white mb-3"
+        placeholder="Enter your name"
+      />
+      <span class="text-danger d-none"
+                >Name must be 3–15 characters including letters, numbers, underscores (_).</span
+              >
+      <input
+        type="email"
+        name="email"
+        id="email"
+        class="form-control bg-transparent text-white mb-3"
+        placeholder="Enter your email"
+      />
+      <span class="text-danger d-none"
+                >Please enter a valid email address (e.g., example@mail.com).</span
+              >
+      <span class="text-danger d-none"
+                >Email Already Exists !</span
+              >
+      <input
+        type="password"
+        name="password"
+        id="password"
+        class="form-control bg-transparent text-white mb-3"
+        placeholder="Enter your password"
+      />
+      <span class="text-danger d-none"
+                >Password must be at least 8 characters including: uppercase, lowercase, number, and special character (e.g., @, #, $, etc.).</span
+              >
+      <span id="inputsRequired" class="text-danger d-none text-center mt-3 mb-4"
+        >All inputs are required
+      </span>
+      <span id="success" class="text-success d-none text-center mt-3 mb-4"">Success</span>
+      <button id="signUpBtn" class="btn btn-outline-info w-100 mt-4">Sign Up</button>
+      <p class="text-center text-white mt-3">
+        You have an account?
+        <a href="../index.html" class="text-white">Sign In</a>
+      </p>
+    </section>
+    <script src="../JS/bootstrap.bundle.min.js"></script>
+    <script src="../JS/signup.js"></script>
+  </body>
+</html>
